@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.UserManagementPanel">
+  <grid id="usrRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="8" vgap="8">
+    <margin top="10" left="10" bottom="10" right="10"/>
+    <constraints><xy x="0" y="0" width="980" height="580"/></constraints>
+    <properties/>
+    <children>
+      <grid id="usrTop" binding="topPanel" layout-manager="FlowLayout" hgap="8" vgap="8" flow-align="0">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <children>
+          <component id="txtNama" class="javax.swing.JTextField" binding="txtNama"><constraints/><properties><columns value="12"/></properties></component>
+          <component id="txtEmail" class="javax.swing.JTextField" binding="txtEmail"><constraints/><properties><columns value="14"/></properties></component>
+          <component id="cmbRole" class="javax.swing.JComboBox" binding="cmbRole"><constraints/></component>
+          <component id="chkAktif" class="javax.swing.JCheckBox" binding="chkAktif"><constraints/><properties><selected value="true"/><text value="Aktif"/></properties></component>
+          <component id="btnAdd" class="javax.swing.JButton" binding="btnTambah"><constraints/><properties><text value="Tambah User"/></properties></component>
+          <component id="btnTog" class="javax.swing.JButton" binding="btnToggleStatus"><constraints/><properties><text value="Ubah Status"/></properties></component>
+          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh"><constraints/><properties><text value="Refresh"/></properties></component>
+        </children>
+      </grid>
+      <scrollpane id="usrScroll" binding="scrollPane">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <children>
+          <component id="tblUsr" class="javax.swing.JTable" binding="table"><constraints/></component>
+        </children>
+      </scrollpane>
+    </children>
+  </grid>
+</form>

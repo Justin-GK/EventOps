@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.ProfilePanel">
+  <grid id="profRoot" binding="rootPanel" layout-manager="GridLayoutManager" row-count="6" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="10" vgap="10">
+    <margin top="24" left="24" bottom="24" right="24"/>
+    <constraints><xy x="0" y="0" width="520" height="360"/></constraints>
+    <properties/>
+    <children>
+      <component id="lblTitle" class="javax.swing.JLabel"><constraints><grid row="0" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0"/></constraints><properties><font size="16" style="1"/><text value="Profil Pengguna"/></properties></component>
+      <component id="lblNama" class="javax.swing.JLabel"><constraints><grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0"/></constraints><properties><text value="Nama Lengkap"/></properties></component>
+      <component id="txtNama" class="javax.swing.JTextField" binding="txtNama"><constraints><grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1"/></constraints><properties/></component>
+      <component id="lblEmail" class="javax.swing.JLabel"><constraints><grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0"/></constraints><properties><text value="Email"/></properties></component>
+      <component id="txtEmail" class="javax.swing.JTextField" binding="txtEmail"><constraints><grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1"/></constraints><properties><editable value="false"/></properties></component>
+      <component id="lblTelp" class="javax.swing.JLabel"><constraints><grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0"/></constraints><properties><text value="No. Telepon"/></properties></component>
+      <component id="txtTelp" class="javax.swing.JTextField" binding="txtNoTelepon"><constraints><grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1"/></constraints><properties/></component>
+      <component id="lblPass" class="javax.swing.JLabel"><constraints><grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0"/></constraints><properties><text value="Password Baru (opsional)"/></properties></component>
+      <component id="txtPass" class="javax.swing.JPasswordField" binding="txtPasswordBaru"><constraints><grid row="4" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1"/></constraints><properties/></component>
+      <component id="btnSave" class="javax.swing.JButton" binding="btnSimpan"><constraints><grid row="5" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0"/></constraints><properties><text value="Simpan Perubahan"/></properties></component>
+    </children>
+  </grid>
+</form>

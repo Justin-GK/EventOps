@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.DashboardPanel">
+  <grid id="dashRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="10" vgap="10">
+    <margin top="12" left="12" bottom="12" right="12"/>
+    <constraints><xy x="0" y="0" width="960" height="580"/></constraints>
+    <properties/>
+    <children>
+      <grid id="dashTop" binding="summaryPanel" layout-manager="GridLayoutManager" row-count="1" column-count="4" same-size-horizontally="true" same-size-vertically="false" hgap="10" vgap="10">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <children>
+          <component id="lblTotalEvents" class="javax.swing.JLabel" binding="lblTotalEvents">
+            <constraints><grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="1"/></constraints>
+            <properties><font size="14" style="1"/><text value="Total Events: 0"/></properties>
+          </component>
+          <component id="lblActiveTasks" class="javax.swing.JLabel" binding="lblActiveTasks">
+            <constraints><grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="1"/></constraints>
+            <properties><font size="14" style="1"/><text value="Active Tasks: 0"/></properties>
+          </component>
+          <component id="lblOpenIncidents" class="javax.swing.JLabel" binding="lblOpenIncidents">
+            <constraints><grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="1"/></constraints>
+            <properties><font size="14" style="1"/><text value="Open Incidents: 0"/></properties>
+          </component>
+          <component id="lblPendingLoans" class="javax.swing.JLabel" binding="lblPendingLoans">
+            <constraints><grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="1"/></constraints>
+            <properties><font size="14" style="1"/><text value="Pending Loans: 0"/></properties>
+          </component>
+        </children>
+      </grid>
+      <scrollpane id="dashScroll" binding="scrollPane">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <children>
+          <component id="tblRecent" class="javax.swing.JTable" binding="tblAuditLogs"><constraints/></component>
+        </children>
+      </scrollpane>
+      <grid id="dashBot" binding="bottomPanel" layout-manager="FlowLayout" hgap="8" vgap="8" flow-align="2">
+        <constraints border-constraint="South"/>
+        <properties/>
+        <children>
+          <component id="btnRefresh" class="javax.swing.JButton" binding="btnRefresh"><constraints/><properties><text value="Refresh"/></properties></component>
+          <component id="btnExport" class="javax.swing.JButton" binding="btnExportCsv"><constraints/><properties><text value="Export Audit CSV"/></properties></component>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.DocumentPanel">
+  <grid id="docRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="8" vgap="8">
+    <margin top="10" left="10" bottom="10" right="10"/>
+    <constraints><xy x="0" y="0" width="960" height="560"/></constraints>
+    <properties/>
+    <children>
+      <grid id="docTop" binding="topPanel" layout-manager="FlowLayout" hgap="8" vgap="8" flow-align="0">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <children>
+          <component id="lblEv" class="javax.swing.JLabel"><constraints/><properties><text value="Event:"/></properties></component>
+          <component id="cmbEvent" class="javax.swing.JComboBox" binding="cmbEvent"><constraints/></component>
+          <component id="lblJudul" class="javax.swing.JLabel"><constraints/><properties><text value="Judul:"/></properties></component>
+          <component id="txtJudul" class="javax.swing.JTextField" binding="txtJudul"><constraints/><properties><columns value="16"/></properties></component>
+          <component id="cmbKat" class="javax.swing.JComboBox" binding="cmbKategori"><constraints/></component>
+          <component id="btnPilih" class="javax.swing.JButton" binding="btnPilihFile"><constraints/><properties><text value="Pilih File"/></properties></component>
+          <component id="btnUpload" class="javax.swing.JButton" binding="btnUpload"><constraints/><properties><text value="Upload"/></properties></component>
+          <component id="btnHapus" class="javax.swing.JButton" binding="btnHapus"><constraints/><properties><text value="Hapus"/></properties></component>
+          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh"><constraints/><properties><text value="Refresh"/></properties></component>
+        </children>
+      </grid>
+      <scrollpane id="docScroll" binding="scrollPane">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <children>
+          <component id="tblDoc" class="javax.swing.JTable" binding="table"><constraints/></component>
+        </children>
+      </scrollpane>
+    </children>
+  </grid>
+</form>
