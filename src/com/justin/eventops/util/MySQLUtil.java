@@ -8,7 +8,7 @@ public final class MySQLUtil {
     private static final String URL =
             "jdbc:mysql://localhost:3306/eventops_db?useSSL=false&serverTimezone=Asia/Jakarta&allowPublicKeyRetrieval=true";
     private static final String USER = "root";
-    private static final String PASS = "";
+    private static final String PASS = "1234";
 
     static {
         try {

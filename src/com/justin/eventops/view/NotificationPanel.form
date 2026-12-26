@@ -1,37 +1,97 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.NotificationPanel">
   <grid id="notifRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="8" vgap="8">
-    <margin top="10" left="10" bottom="10" right="10"/>
-    <constraints><xy x="0" y="0" width="960" height="580"/></constraints>
-    <properties/>
+    <constraints>
+      <xy x="0" y="0" width="960" height="580" />
+    </constraints>
+    <properties />
+    <border type="none" />
     <children>
       <grid id="notifTop" binding="formPanel" layout-manager="GridLayoutManager" row-count="3" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="8" vgap="6">
-        <constraints border-constraint="North"/>
-        <properties/>
+        <margin top="0" left="0" bottom="0" right="0" />
+        <constraints border-constraint="North" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="lblJudul" class="javax.swing.JLabel"><constraints><grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0"/></constraints><properties><text value="Judul Pesan"/></properties></component>
-          <component id="txtJudul" class="javax.swing.JTextField" binding="txtJudul"><constraints><grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1"/></constraints><properties/></component>
-          <component id="lblIsi" class="javax.swing.JLabel"><constraints><grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="9" fill="0"/></constraints><properties><text value="Isi Pesan"/></properties></component>
-          <scrollpane id="isiScroll"><constraints><grid row="1" column="1" row-span="1" col-span="1" vsize-policy="2" hsize-policy="6" anchor="0" fill="3"/></constraints><properties/><children>
-            <component id="txtIsi" class="javax.swing.JTextArea" binding="txtIsi"><constraints/><properties><rows value="3"/></properties></component>
-          </children></scrollpane>
-          <grid id="notifBtns" layout-manager="FlowLayout" hgap="8" vgap="0" flow-align="2">
-            <constraints><grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0"/></constraints>
-            <properties/>
+          <component id="lblJudul" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" />
+            </constraints>
+            <properties>
+              <text value="Judul Pesan" />
+            </properties>
+          </component>
+          <component id="txtJudul" class="javax.swing.JTextField" binding="txtJudul">
+            <constraints>
+              <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" />
+            </constraints>
+            <properties />
+          </component>
+          <component id="lblIsi" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="9" fill="0" />
+            </constraints>
+            <properties>
+              <text value="Isi Pesan" />
+            </properties>
+          </component>
+          <scrollpane id="isiScroll">
+            <constraints>
+              <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="2" hsize-policy="6" anchor="0" fill="3" />
+            </constraints>
+            <properties />
+            <border type="none" />
             <children>
-              <component id="cmbTipe" class="javax.swing.JComboBox" binding="cmbTipe"><constraints/></component>
-              <component id="btnKirim" class="javax.swing.JButton" binding="btnKirim"><constraints/><properties><text value="Kirim Broadcast"/></properties></component>
-              <component id="btnBaca" class="javax.swing.JButton" binding="btnTandaiBaca"><constraints/><properties><text value="Tandai Dibaca"/></properties></component>
-              <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh"><constraints/><properties><text value="Refresh"/></properties></component>
+              <component id="txtIsi" class="javax.swing.JTextArea" binding="txtIsi">
+                <constraints />
+                <properties>
+                  <rows value="3" />
+                </properties>
+              </component>
+            </children>
+          </scrollpane>
+          <grid id="notifBtns" layout-manager="FlowLayout" hgap="8" vgap="0" flow-align="2">
+            <constraints>
+              <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" />
+            </constraints>
+            <properties />
+            <border type="none" />
+            <children>
+              <component id="cmbTipe" class="javax.swing.JComboBox" binding="cmbTipe">
+                <constraints />
+                <properties />
+              </component>
+              <component id="btnKirim" class="javax.swing.JButton" binding="btnKirim">
+                <constraints />
+                <properties>
+                  <text value="Kirim Broadcast" />
+                </properties>
+              </component>
+              <component id="btnBaca" class="javax.swing.JButton" binding="btnTandaiBaca">
+                <constraints />
+                <properties>
+                  <text value="Tandai Dibaca" />
+                </properties>
+              </component>
+              <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh">
+                <constraints />
+                <properties>
+                  <text value="Refresh" />
+                </properties>
+              </component>
             </children>
           </grid>
         </children>
       </grid>
       <scrollpane id="notifScroll" binding="scrollPane">
-        <constraints border-constraint="Center"/>
-        <properties/>
+        <constraints border-constraint="Center" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="tblNotif" class="javax.swing.JTable" binding="table"><constraints/></component>
+          <component id="tblNotif" class="javax.swing.JTable" binding="table">
+            <constraints />
+            <properties />
+          </component>
         </children>
       </scrollpane>
     </children>

@@ -1,30 +1,76 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.IncidentPanel">
   <grid id="incRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="8" vgap="8">
-    <margin top="10" left="10" bottom="10" right="10"/>
-    <constraints><xy x="0" y="0" width="980" height="580"/></constraints>
-    <properties/>
+    <constraints>
+      <xy x="0" y="0" width="980" height="580" />
+    </constraints>
+    <properties />
+    <border type="none" />
     <children>
       <grid id="incTop" binding="topPanel" layout-manager="FlowLayout" hgap="8" vgap="8" flow-align="0">
-        <constraints border-constraint="North"/>
-        <properties/>
+        <constraints border-constraint="North" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="lblEv" class="javax.swing.JLabel"><constraints/><properties><text value="Event:"/></properties></component>
-          <component id="cmbEvent" class="javax.swing.JComboBox" binding="cmbEvent"><constraints/></component>
-          <component id="txtJudul" class="javax.swing.JTextField" binding="txtJudul"><constraints/><properties><columns value="14"/></properties></component>
-          <component id="cmbSev" class="javax.swing.JComboBox" binding="cmbSeverity"><constraints/></component>
-          <component id="btnBukti" class="javax.swing.JButton" binding="btnPilihBukti"><constraints/><properties><text value="Pilih Bukti"/></properties></component>
-          <component id="btnLapor" class="javax.swing.JButton" binding="btnLapor"><constraints/><properties><text value="Lapor"/></properties></component>
-          <component id="cmbStat" class="javax.swing.JComboBox" binding="cmbStatus"><constraints/></component>
-          <component id="btnUpd" class="javax.swing.JButton" binding="btnUpdateStatus"><constraints/><properties><text value="Update Status"/></properties></component>
-          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh"><constraints/><properties><text value="Refresh"/></properties></component>
+          <component id="lblEv" class="javax.swing.JLabel">
+            <constraints />
+            <properties>
+              <text value="Event:" />
+            </properties>
+          </component>
+          <component id="cmbEvent" class="javax.swing.JComboBox" binding="cmbEvent">
+            <constraints />
+            <properties />
+          </component>
+          <component id="txtJudul" class="javax.swing.JTextField" binding="txtJudul">
+            <constraints />
+            <properties>
+              <columns value="14" />
+            </properties>
+          </component>
+          <component id="cmbSev" class="javax.swing.JComboBox" binding="cmbSeverity">
+            <constraints />
+            <properties />
+          </component>
+          <component id="btnBukti" class="javax.swing.JButton" binding="btnPilihBukti">
+            <constraints />
+            <properties>
+              <text value="Pilih Bukti" />
+            </properties>
+          </component>
+          <component id="btnLapor" class="javax.swing.JButton" binding="btnLapor">
+            <constraints />
+            <properties>
+              <text value="Lapor" />
+            </properties>
+          </component>
+          <component id="cmbStat" class="javax.swing.JComboBox" binding="cmbStatus">
+            <constraints />
+            <properties />
+          </component>
+          <component id="btnUpd" class="javax.swing.JButton" binding="btnUpdateStatus">
+            <constraints />
+            <properties>
+              <text value="Update Status" />
+            </properties>
+          </component>
+          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh">
+            <constraints />
+            <properties>
+              <text value="Refresh" />
+            </properties>
+          </component>
         </children>
       </grid>
       <scrollpane id="incScroll" binding="scrollPane">
-        <constraints border-constraint="Center"/>
-        <properties/>
+        <constraints border-constraint="Center" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="tblInc" class="javax.swing.JTable" binding="table"><constraints/></component>
+          <component id="tblInc" class="javax.swing.JTable" binding="table">
+            <constraints />
+            <properties />
+          </component>
         </children>
       </scrollpane>
     </children>

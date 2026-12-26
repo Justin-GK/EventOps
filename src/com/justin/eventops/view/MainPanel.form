@@ -1,84 +1,151 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.MainPanel">
   <grid id="mainRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="8" vgap="8">
-    <margin top="8" left="8" bottom="8" right="8"/>
-    <constraints><xy x="0" y="0" width="1180" height="760"/></constraints>
-    <properties/>
+    <constraints>
+      <xy x="0" y="0" width="1180" height="760" />
+    </constraints>
+    <properties />
+    <border type="none" />
     <children>
       <grid id="sidebar" binding="sidebarPanel" layout-manager="GridLayoutManager" row-count="16" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="6" vgap="6">
-        <margin top="8" left="8" bottom="8" right="8"/>
-        <constraints border-constraint="West"/>
-        <properties/>
+        <margin top="8" left="8" bottom="8" right="8" />
+        <constraints border-constraint="West" />
+        <properties />
+        <border type="none" />
         <children>
           <component id="lblUser" class="javax.swing.JLabel" binding="lblUserInfo">
-            <constraints><grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="1"/></constraints>
-            <properties><font size="13" style="1"/><text value="User [ROLE]"/></properties>
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="1" />
+            </constraints>
+            <properties>
+              <font size="13" style="1" />
+              <text value="User [ROLE]" />
+            </properties>
           </component>
           <component id="btnDashboard" class="javax.swing.JButton" binding="btnDashboard">
-            <constraints><grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Dashboard"/></properties>
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Dashboard" />
+            </properties>
           </component>
           <component id="btnEvents" class="javax.swing.JButton" binding="btnEvents">
-            <constraints><grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Events"/></properties>
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Events" />
+            </properties>
           </component>
           <component id="btnRunsheet" class="javax.swing.JButton" binding="btnRunsheet">
-            <constraints><grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Runsheet"/></properties>
+            <constraints>
+              <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Runsheet" />
+            </properties>
           </component>
           <component id="btnTasks" class="javax.swing.JButton" binding="btnTasks">
-            <constraints><grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Tasks"/></properties>
+            <constraints>
+              <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Tasks" />
+            </properties>
           </component>
           <component id="btnChecklist" class="javax.swing.JButton" binding="btnChecklist">
-            <constraints><grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Checklist"/></properties>
+            <constraints>
+              <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Checklist" />
+            </properties>
           </component>
           <component id="btnInventory" class="javax.swing.JButton" binding="btnInventory">
-            <constraints><grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Inventory"/></properties>
+            <constraints>
+              <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Inventory" />
+            </properties>
           </component>
           <component id="btnAttendance" class="javax.swing.JButton" binding="btnAttendance">
-            <constraints><grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Attendance"/></properties>
+            <constraints>
+              <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Attendance" />
+            </properties>
           </component>
           <component id="btnIncidents" class="javax.swing.JButton" binding="btnIncidents">
-            <constraints><grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Incidents"/></properties>
+            <constraints>
+              <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Incidents" />
+            </properties>
           </component>
           <component id="btnDocuments" class="javax.swing.JButton" binding="btnDocuments">
-            <constraints><grid row="9" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Documents"/></properties>
+            <constraints>
+              <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Documents" />
+            </properties>
           </component>
           <component id="btnNotifications" class="javax.swing.JButton" binding="btnNotifications">
-            <constraints><grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Notifications"/></properties>
+            <constraints>
+              <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Notifications" />
+            </properties>
           </component>
           <component id="btnUsers" class="javax.swing.JButton" binding="btnUsers">
-            <constraints><grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Users"/></properties>
+            <constraints>
+              <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Users" />
+            </properties>
           </component>
           <component id="btnProfile" class="javax.swing.JButton" binding="btnProfile">
-            <constraints><grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Profile"/></properties>
+            <constraints>
+              <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Profile" />
+            </properties>
           </component>
           <vspacer id="sideSpacer">
-            <constraints><grid row="13" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2"/></constraints>
+            <constraints>
+              <grid row="13" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" />
+            </constraints>
           </vspacer>
           <component id="btnExportCsv" class="javax.swing.JButton" binding="btnExportCsv">
-            <constraints><grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Export Audit CSV"/></properties>
+            <constraints>
+              <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Export Audit CSV" />
+            </properties>
           </component>
           <component id="btnLogout" class="javax.swing.JButton" binding="btnLogout">
-            <constraints><grid row="15" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1"/></constraints>
-            <properties><text value="Logout"/></properties>
+            <constraints>
+              <grid row="15" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
+            </constraints>
+            <properties>
+              <text value="Logout" />
+            </properties>
           </component>
         </children>
       </grid>
       <grid id="content" binding="contentPanel" layout-manager="CardLayout" hgap="0" vgap="0">
-        <constraints border-constraint="Center"/>
-        <properties/>
-        <children/>
+        <constraints border-constraint="Center" />
+        <properties />
+        <border type="none" />
+        <children />
       </grid>
     </children>
   </grid>

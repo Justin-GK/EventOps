@@ -1,32 +1,88 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.InventoryPanel">
   <grid id="invRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="8" vgap="8">
-    <margin top="10" left="10" bottom="10" right="10"/>
-    <constraints><xy x="0" y="0" width="980" height="580"/></constraints>
-    <properties/>
+    <constraints>
+      <xy x="0" y="0" width="980" height="580" />
+    </constraints>
+    <properties />
+    <border type="none" />
     <children>
       <grid id="invTop" binding="topPanel" layout-manager="FlowLayout" hgap="8" vgap="8" flow-align="0">
-        <constraints border-constraint="North"/>
-        <properties/>
+        <constraints border-constraint="North" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="lblEv" class="javax.swing.JLabel"><constraints/><properties><text value="Event:"/></properties></component>
-          <component id="cmbEvent" class="javax.swing.JComboBox" binding="cmbEvent"><constraints/></component>
-          <component id="lblItem" class="javax.swing.JLabel"><constraints/><properties><text value="Barang:"/></properties></component>
-          <component id="cmbItem" class="javax.swing.JComboBox" binding="cmbItem"><constraints/></component>
-          <component id="lblQty" class="javax.swing.JLabel"><constraints/><properties><text value="Qty:"/></properties></component>
-          <component id="spnQty" class="javax.swing.JSpinner" binding="spnJumlah"><constraints/></component>
-          <component id="btnPinjam" class="javax.swing.JButton" binding="btnPinjam"><constraints/><properties><text value="Ajukan Pinjam"/></properties></component>
-          <component id="btnApprove" class="javax.swing.JButton" binding="btnApprove"><constraints/><properties><text value="Approve"/></properties></component>
-          <component id="btnReturn" class="javax.swing.JButton" binding="btnReturn"><constraints/><properties><text value="Verifikasi Kembali"/></properties></component>
-          <component id="btnAddBarang" class="javax.swing.JButton" binding="btnTambahBarang"><constraints/><properties><text value="+ Barang"/></properties></component>
-          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh"><constraints/><properties><text value="Refresh"/></properties></component>
+          <component id="lblEv" class="javax.swing.JLabel">
+            <constraints />
+            <properties>
+              <text value="Event:" />
+            </properties>
+          </component>
+          <component id="cmbEvent" class="javax.swing.JComboBox" binding="cmbEvent">
+            <constraints />
+            <properties />
+          </component>
+          <component id="lblItem" class="javax.swing.JLabel">
+            <constraints />
+            <properties>
+              <text value="Barang:" />
+            </properties>
+          </component>
+          <component id="cmbItem" class="javax.swing.JComboBox" binding="cmbItem">
+            <constraints />
+            <properties />
+          </component>
+          <component id="lblQty" class="javax.swing.JLabel">
+            <constraints />
+            <properties>
+              <text value="Qty:" />
+            </properties>
+          </component>
+          <component id="spnQty" class="javax.swing.JSpinner" binding="spnJumlah">
+            <constraints />
+            <properties />
+          </component>
+          <component id="btnPinjam" class="javax.swing.JButton" binding="btnPinjam">
+            <constraints />
+            <properties>
+              <text value="Ajukan Pinjam" />
+            </properties>
+          </component>
+          <component id="btnApprove" class="javax.swing.JButton" binding="btnApprove">
+            <constraints />
+            <properties>
+              <text value="Approve" />
+            </properties>
+          </component>
+          <component id="btnReturn" class="javax.swing.JButton" binding="btnReturn">
+            <constraints />
+            <properties>
+              <text value="Verifikasi Kembali" />
+            </properties>
+          </component>
+          <component id="btnAddBarang" class="javax.swing.JButton" binding="btnTambahBarang">
+            <constraints />
+            <properties>
+              <text value="+ Barang" />
+            </properties>
+          </component>
+          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh">
+            <constraints />
+            <properties>
+              <text value="Refresh" />
+            </properties>
+          </component>
         </children>
       </grid>
       <scrollpane id="invScroll" binding="scrollPane">
-        <constraints border-constraint="Center"/>
-        <properties/>
+        <constraints border-constraint="Center" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="tblInv" class="javax.swing.JTable" binding="table"><constraints/></component>
+          <component id="tblInv" class="javax.swing.JTable" binding="table">
+            <constraints />
+            <properties />
+          </component>
         </children>
       </scrollpane>
     </children>

@@ -1,29 +1,74 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.justin.eventops.view.EventPanel">
   <grid id="evRoot" binding="rootPanel" layout-manager="BorderLayout" hgap="8" vgap="8">
-    <margin top="10" left="10" bottom="10" right="10"/>
-    <constraints><xy x="0" y="0" width="980" height="580"/></constraints>
-    <properties/>
+    <constraints>
+      <xy x="0" y="0" width="980" height="580" />
+    </constraints>
+    <properties />
+    <border type="none" />
     <children>
       <grid id="evTop" binding="topPanel" layout-manager="FlowLayout" hgap="8" vgap="8" flow-align="0">
-        <constraints border-constraint="North"/>
-        <properties/>
+        <constraints border-constraint="North" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="lblNama" class="javax.swing.JLabel"><constraints/><properties><text value="Nama Event:"/></properties></component>
-          <component id="txtNama" class="javax.swing.JTextField" binding="txtNamaEvent"><constraints/><properties><columns value="14"/></properties></component>
-          <component id="lblLok" class="javax.swing.JLabel"><constraints/><properties><text value="Lokasi:"/></properties></component>
-          <component id="txtLok" class="javax.swing.JTextField" binding="txtLokasi"><constraints/><properties><columns value="12"/></properties></component>
-          <component id="cmbStat" class="javax.swing.JComboBox" binding="cmbStatus"><constraints/></component>
-          <component id="btnAdd" class="javax.swing.JButton" binding="btnTambah"><constraints/><properties><text value="Tambah Event"/></properties></component>
-          <component id="btnDel" class="javax.swing.JButton" binding="btnHapus"><constraints/><properties><text value="Hapus"/></properties></component>
-          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh"><constraints/><properties><text value="Refresh"/></properties></component>
+          <component id="lblNama" class="javax.swing.JLabel">
+            <constraints />
+            <properties>
+              <text value="Nama Event:" />
+            </properties>
+          </component>
+          <component id="txtNama" class="javax.swing.JTextField" binding="txtNamaEvent">
+            <constraints />
+            <properties>
+              <columns value="14" />
+            </properties>
+          </component>
+          <component id="lblLok" class="javax.swing.JLabel">
+            <constraints />
+            <properties>
+              <text value="Lokasi:" />
+            </properties>
+          </component>
+          <component id="txtLok" class="javax.swing.JTextField" binding="txtLokasi">
+            <constraints />
+            <properties>
+              <columns value="12" />
+            </properties>
+          </component>
+          <component id="cmbStat" class="javax.swing.JComboBox" binding="cmbStatus">
+            <constraints />
+            <properties />
+          </component>
+          <component id="btnAdd" class="javax.swing.JButton" binding="btnTambah">
+            <constraints />
+            <properties>
+              <text value="Tambah Event" />
+            </properties>
+          </component>
+          <component id="btnDel" class="javax.swing.JButton" binding="btnHapus">
+            <constraints />
+            <properties>
+              <text value="Hapus" />
+            </properties>
+          </component>
+          <component id="btnRef" class="javax.swing.JButton" binding="btnRefresh">
+            <constraints />
+            <properties>
+              <text value="Refresh" />
+            </properties>
+          </component>
         </children>
       </grid>
       <scrollpane id="evScroll" binding="scrollPane">
-        <constraints border-constraint="Center"/>
-        <properties/>
+        <constraints border-constraint="Center" />
+        <properties />
+        <border type="none" />
         <children>
-          <component id="tblEv" class="javax.swing.JTable" binding="table"><constraints/></component>
+          <component id="tblEv" class="javax.swing.JTable" binding="table">
+            <constraints />
+            <properties />
+          </component>
         </children>
       </scrollpane>
     </children>
